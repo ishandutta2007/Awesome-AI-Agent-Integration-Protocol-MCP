@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="180" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;140;180" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="180" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;220;180" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Protocol Connection Lines (Background Layer) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.25" fill="none">
+    <path d="M 60 290 Q 300 240 600 290 T 1140 290">
+      <animate attributeName="stroke-opacity" values="0.15;0.4;0.15" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 70 Q 300 110 600 70 T 1140 70">
+      <animate attributeName="stroke-opacity" values="0.15;0.35;0.15" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Data Pulse Nodes -->
+  <circle cx="140" cy="282" r="4" fill="#38bdf8">
+    <animate attributeName="cx" values="140;1060;140" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1060" cy="78" r="4" fill="#c084fc">
+    <animate attributeName="cx" values="1060;140;1060" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Text & Badges (Always on Top) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Top Pill -->
+    <rect x="460" y="54" width="280" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="600" y="74" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="1.5">MODEL CONTEXT PROTOCOL</text>
+
+    <!-- Main Title -->
+    <text x="600" y="152" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome AI Agent Integration (MCP)
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="196" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated Open-Source MCP Servers, SDKs, Gateways, Clients &amp; Hosted Platforms
+    </text>
+
+    <!-- Feature Pills -->
+    <g font-size="13" font-weight="600" fill="#e2e8f0">
+      <rect x="275" y="232" width="145" height="32" rx="8" fill="#0f172a" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="347.5" y="253">MCP Servers</text>
+
+      <rect x="438" y="232" width="145" height="32" rx="8" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="510.5" y="253">Official SDKs</text>
+
+      <rect x="601" y="232" width="160" height="32" rx="8" fill="#0f172a" fill-opacity="0.85" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text x="681" y="253">Gateways &amp; Proxies</text>
+
+      <rect x="779" y="232" width="146" height="32" rx="8" fill="#0f172a" fill-opacity="0.85" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="852" y="253">SaaS &amp; Pricing</text>
+    </g>
+  </g>
+</svg>
